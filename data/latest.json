@@ -1,12 +1,12 @@
 {
   "source": "Open-Meteo Marine 보조자료",
   "primarySource": "기상청 해양종합관측자료",
-  "primaryStatus": "기상청 연결 지연: HTTP 504",
+  "primaryStatus": "기상청 연결 지연: The read operation timed out",
   "station": "기장 앞바다 해양 격자",
-  "updatedAt": "2026-11-29T05:56:41.903998+09:00",
-  "observedAt": "2026-11-29T05:45",
-  "temperature": 15.6,
-  "waveHeight": 0.8,
+  "updatedAt": "2026-11-29T11:07:09.253685+09:00",
+  "observedAt": "2026-11-29T11:00",
+  "temperature": 15.5,
+  "waveHeight": 0.84,
   "history": [
     {
       "date": "2026-11-23",
