@@ -3,10 +3,10 @@
   "primarySource": "기상청 해양종합관측자료",
   "primaryStatus": "기상청 연결 지연: HTTP 504",
   "station": "기장 앞바다 해양 격자",
-  "updatedAt": "2026-12-15T00:41:07.316072+09:00",
-  "observedAt": "2026-12-15T00:30",
-  "temperature": 16.7,
-  "waveHeight": 2.76,
+  "updatedAt": "2026-12-15T21:41:47.531508+09:00",
+  "observedAt": "2026-12-15T21:30",
+  "temperature": 16.6,
+  "waveHeight": 1.3,
   "history": [
     {
       "date": "2026-12-09",
@@ -34,7 +34,7 @@
     },
     {
       "date": "2026-12-15",
-      "temperature": 16.7
+      "temperature": 16.6
     }
   ],
   "redTide": {
