@@ -1,17 +1,13 @@
 {
   "source": "Open-Meteo Marine 보조자료",
   "primarySource": "기상청 해양종합관측자료",
-  "primaryStatus": "기상청 연결 지연: HTTP 504",
+  "primaryStatus": "기상청 연결 지연: 응답에서 수온 항목을 찾지 못했습니다: #START7777 #            TM       STN                   STN           LON           LAT     WH   WD",
   "station": "기장 앞바다 해양 격자",
-  "updatedAt": "2026-12-31T20:00:04.500372+09:00",
-  "observedAt": "2026-12-31T20:00",
-  "temperature": 15.2,
-  "waveHeight": 0.36,
+  "updatedAt": "2027-01-01T03:47:44.584730+09:00",
+  "observedAt": "2027-01-01T03:45",
+  "temperature": 15.3,
+  "waveHeight": 0.86,
   "history": [
-    {
-      "date": "2026-12-25",
-      "temperature": 15.8
-    },
     {
       "date": "2026-12-26",
       "temperature": 15.4
@@ -30,11 +26,15 @@
     },
     {
       "date": "2026-12-30",
-      "temperature": 15.0
+      "temperature": 15.1
     },
     {
       "date": "2026-12-31",
-      "temperature": 15.1
+      "temperature": 15.4
+    },
+    {
+      "date": "2027-01-01",
+      "temperature": 15.5
     }
   ],
   "redTide": {
